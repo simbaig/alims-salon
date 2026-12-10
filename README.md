@@ -1,60 +1,47 @@
-# Alim's Unisex Salon & Makeover – sample website
+# Alim's Unisex Salon & Makeover
 
 **Live site:** https://simbaig.github.io/alims-salon/
 
-Five-page demo site to show Alim before pitching. Plain HTML/CSS/JS, no build step.
-Media size: ~21 MB (photos 6 MB, videos 15 MB).
-Animations: GSAP 3.13 (ScrollTrigger, SplitText) + Lenis smooth scroll, loaded from jsDelivr.
-
-## Run it locally
-
-```powershell
-python -m http.server 5510 --directory alims-salon
-```
-Then open http://localhost:5510
+Website for Alim's Unisex Salon & Makeover: four salons in Mira Road East and Bhayander East, open 10 am to 10 pm every day.
+It's built mobile-first, since most customers will find the salon on their phone. Every page has quick Call, WhatsApp and Book now buttons.
 
 ## Pages
 
 | Page | What's on it |
 |---|---|
-| `index.html` | Preloader, animated scissors logo, real-work horizontal scroll, **real salon videos**, counters, expanding bridal image, reviews, live open/closed per salon |
-| `services.html` | Filterable service accordion with prices, the two real **rate boards** typed out, "what should I book?" quiz |
-| `bridal.html` | Wedding-week timeline, stacked cards (with real videos), wedding-date → WhatsApp form |
-| `salons.html` | All 4 salons with photo, call / directions / copy address, map switcher, live Mumbai clock |
-| `book.html` | 4-step booking wizard with live ticket → opens WhatsApp to the chosen salon's number |
+| [Home](https://simbaig.github.io/alims-salon/) | Photo banner, services, real client videos, recent work, bridal, Google reviews, all four branches |
+| [Services](https://simbaig.github.io/alims-salon/services.html) | Every service with prices, the salon rate boards, and a short quiz to help choose a service |
+| [Bridal](https://simbaig.github.io/alims-salon/bridal.html) | Wedding-week plan (trial to reception) and a wedding-date enquiry that opens WhatsApp |
+| [Salons](https://simbaig.github.io/alims-salon/salons.html) | All four branches with call, WhatsApp, directions, a map, and a photo gallery |
+| [Book](https://simbaig.github.io/alims-salon/book.html) | Pick a service, branch and time; the request is sent to that branch's WhatsApp |
 
-## Logo
+## Branches
 
-`images/logo.svg` (full wordmark) and `images/mark.svg` (favicon). The "A" is a pair of open scissors with a red pivot screw.
-**Note:** the real signboards already use a script "Alim's" logo with a comb + scissors and a red heart over the i. The new mark is a proposed modern refresh – ask Alim which he prefers.
+| Salon | Address | Phone |
+|---|---|---|
+| Kanakia | Shop 1, Jag Shanti Niketan Bldg, Kanakia Rd, opp. Sudama Restaurant, near PVR, Mira Road E 401105 | 095883 29225 |
+| Sai Baba Nagar | Shop 10, Stainley Regency, near Cinemax, Kanakia Rd, Mira Road E 401107 | 087796 65724 |
+| Naya Nagar | Baug-e-Rehmat CHS, Pooja Nagar, Back Rd, Naya Nagar, Mira Road E 401107 | 087798 47367 |
+| Jesal Park (salon & academy) | Shop 1, Jesal Park, Bhayander E 401105 | 095883 29225 |
 
-## Where the info came from (Google Maps, checked 10 Dec 2026)
+## Still to review
 
-| Salon | Address | Phone | Rating |
-|---|---|---|---|
-| Kanakia (main) | Shop 1, Jag Shanti Niketan Bldg, Kanakia Rd, opp. Sudama Restaurant, near PVR, Mira Road E 401105 | 095883 29225 | 4.8 (615) |
-| Sai Baba Nagar | Shop 10, Stainley Regency, near Cinemax, Kanakia Rd, opp. Sudama Pure Veg, Mira Road E 401107 | 087796 65724 | 4.9 (91) |
-| Naya Nagar (new) | Baug-e-Rehmat CHS, Pooja Nagar, Back Rd, Naya Nagar, Mira Road E 401107 | 087798 47367 | 5.0 (1) |
-| Jesal Park (salon & academy) | Shop 1, Jesal Park, Bhayander E 401105 | 095883 29225 | 4.6 (153) |
-| ~~New Golden Nest~~ | Janki Heights, New Golden Nest Rd, Bhayander E | 087798 47367 | *Temporarily closed* – not listed (its photos are used in galleries) |
+- [ ] Prices for each branch (the site uses the Naya Nagar and Jesal Park rate boards)
+- [ ] Bridal packages, and real bridal photos to replace the current stock ones
+- [ ] Which WhatsApp number should receive bookings for each branch
+- [ ] Logo: keep the current signboard logo or use the new scissors mark
+- [ ] Any photos to add, swap or remove
 
-- Hours: 10 AM – 10 PM, all days.
-- **Prices** come from the rate boards photographed at Naya Nagar and Jesal Park (on Google Maps). The Jesal Park board also says "6 services → 20% discount".
-- Reviews mention: Alim, Bhavin, hair colour, Olaplex, hair botox, scalp treatment, face structure analysis.
+## Updating the site
 
-## Photos & videos
+Plain HTML, CSS and JavaScript, with no build step. Edit the files and push to `main`; GitHub Pages updates the live site in a minute or two.
 
-- **Real** photos and videos are saved in the project (downloaded 11 Dec 2026 from the salons' Google Maps listings):
-  - `images/real/` – 23 photos: work, interiors, signboards, the two rate boards
-  - `video/` – 4 clips (720p MP4): balayage, soft highlights, honey waves, men's cut
-- **Stock** (Unsplash, free licence) only where there's no real photo: bridal (2), facial (2) – still loaded from Unsplash's CDN.
-- To swap a photo, replace the file in `images/real/` with the same name.
-- Many Google Maps photos are uploaded by customers. **Get Alim's OK (and ideally the client's) before publishing** – use his own photos where possible.
+- Photos are in `images/real/`. To swap one, replace the file and keep the same name.
+- Videos are in `video/`.
+- To preview locally, run this from this folder and open http://localhost:5510:
 
-## Confirm with Alim before going live
+```powershell
+python -m http.server 5510
+```
 
-- [ ] Prices per branch (boards differ slightly – e.g. hair spa ₹399 vs ₹500)
-- [ ] Bridal packages and real bridal photos (currently stock)
-- [ ] Which number receives WhatsApp bookings for each salon
-- [ ] Logo: keep his script sign logo or use the new scissors mark
-- [ ] Permission for the customer photos/videos used
+Photos and videos come from the salons' Google Maps listings. Bridal and facial images are free stock photos from Unsplash.
