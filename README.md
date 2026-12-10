@@ -1,5 +1,7 @@
 # Alim's Unisex Salon & Makeover – sample website
 
+**Live site:** https://simbaig.github.io/alims-salon/
+
 Five-page demo site to show Alim before pitching. Plain HTML/CSS/JS, no build step.
 Media size: ~21 MB (photos 6 MB, videos 15 MB).
 Animations: GSAP 3.13 (ScrollTrigger, SplitText) + Lenis smooth scroll, loaded from jsDelivr.
